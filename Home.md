@@ -1,4 +1,28 @@
-Tervetuloa fj16-roihuapp-react-native wikiin.
+Tervetuloa fj16-roihuapp-react-native wikiin. Welcome to the wiki of fj16-roihuapp-react-native.
+
+# Screen Shots of the Finished App
+
+![Paikat](files/Paikat-2016-05-17.png)
+1-Kalenteri.png
+1-Kalenteri2.png
+2-Kartta.png
+2-Kartta2.png
+3-1-Tapahtumat.png
+3-1-Tapahtumat2.png
+3-2-Ohjeet.png
+3-2-Ohjeet2.png
+3-2-Ohjeet3.png
+3-3-Paikat.png
+3-3-Paikat2.png
+3-3-Paikat3.png
+4-Aktiviteetit.png
+4-Aktiviteetit2.png
+4-Aktiviteetit3.png
+6-Asetukset.png
+
+# Plans From the Time When Building the App
+
+The contents from here on were written before the app existed, and they represent the plans of what the app should be.
 
 ### Sovelluksen toimintojen kuvaukset
 
