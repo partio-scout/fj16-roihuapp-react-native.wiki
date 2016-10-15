@@ -6,21 +6,54 @@ The following sections display the screen shots of the finished app.
 
 [Paikat](files/Paikat-2016-05-17.png)
 
+### Kalenteri / Calendar
+
 ![Paikat](files/1-Kalenteri.png)
+
 ![Paikat](files/1-Kalenteri2.png)
+
+### Kartta / Map
+
 ![Paikat](files/2-Kartta.png)
+
 ![Paikat](files/2-Kartta2.png)
+
+### Tapahtumat / Events
+
 ![Paikat](files/3-1-Tapahtumat.png)
+
 ![Paikat](files/3-1-Tapahtumat2.png)
+
+### Ohjeet / Instructions
+
 ![Paikat](files/3-2-Ohjeet.png)
+
 ![Paikat](files/3-2-Ohjeet2.png)
+
 ![Paikat](files/3-2-Ohjeet3.png)
+
+### Paikat / Locations
+
 ![Paikat](files/3-3-Paikat.png)
+
 ![Paikat](files/3-3-Paikat2.png)
+
 ![Paikat](files/3-3-Paikat3.png)
+
+### Aktiviteetit / Activities
+
 ![Paikat](files/4-Aktiviteetit.png)
+
 ![Paikat](files/4-Aktiviteetit2.png)
+
 ![Paikat](files/4-Aktiviteetit3.png)
+
+### Minä / Me
+
+Tätä kuvaa ei ole. / This image is missing.
+
+### Asetukset / Settings
+
 ![Paikat](files/6-Asetukset.png)
 
 # Plans From the Time When Building the App
