@@ -6,7 +6,7 @@ The following sections display the screen shots of the finished app.
 
 ### Kalenteri / Calendar
 
-[Calendar Event List](https://github.com/partio-scout/fj16-roihuapp-react-native/wiki/files/1-Kalenteri.png)
+[Calendar Event List](files/1-Kalenteri.png)
 
 [Calendar Event Details](files/1-Kalenteri2.png)
 
