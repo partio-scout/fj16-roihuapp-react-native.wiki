@@ -2,6 +2,8 @@ Tervetuloa fj16-roihuapp-react-native wikiin. Welcome to the wiki of fj16-roihua
 
 # Screen Shots of the Finished App
 
+The following sections display the screen shots of the finished app.
+
 ![Paikat](files/Paikat-2016-05-17.png)
 
 ![Paikat](files/1-Kalenteri.png)
