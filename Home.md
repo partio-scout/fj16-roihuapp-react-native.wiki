@@ -6,45 +6,45 @@ The following sections display the screen shots of the finished app.
 
 ### Kalenteri / Calendar
 
-![Calendar Event List](files/1-Kalenteri.png)
+[Calendar Event List](files/1-Kalenteri.png)
 
-![Calendar Event Details](files/1-Kalenteri2.png)
+[Calendar Event Details](files/1-Kalenteri2.png)
 
 ### Kartta / Map
 
-![Map Zoomed Out](files/2-Kartta.png)
+[Map Zoomed Out](files/2-Kartta.png)
 
-![Map Zoomed In](files/2-Kartta2.png)
+[Map Zoomed In](files/2-Kartta2.png)
 
 ### Tapahtumat / Events
 
-![Paikat](files/3-1-Tapahtumat.png)
+[Event Search Results](files/3-1-Tapahtumat.png)
 
-![Paikat](files/3-1-Tapahtumat2.png)
+[Event Details](files/3-1-Tapahtumat2.png)
 
 ### Ohjeet / Instructions
 
-![Paikat](files/3-2-Ohjeet.png)
+[Instruction Categories](files/3-2-Ohjeet.png)
 
-![Paikat](files/3-2-Ohjeet2.png)
+[Instruction Titles](files/3-2-Ohjeet2.png)
 
-![Paikat](files/3-2-Ohjeet3.png)
+[Instruction Article](files/3-2-Ohjeet3.png)
 
 ### Paikat / Locations
 
-![Paikat](files/3-3-Paikat.png)
+[Location Categories](files/3-3-Paikat.png)
 
-![Paikat](files/3-3-Paikat2.png)
+[Location Titles](files/3-3-Paikat2.png)
 
-![Paikat](files/3-3-Paikat3.png)
+[Location Details](files/3-3-Paikat3.png)
 
 ### Aktiviteetit / Activities
 
-![Paikat](files/4-Aktiviteetit.png)
+[Activity Categories](files/4-Aktiviteetit.png)
 
-![Paikat](files/4-Aktiviteetit2.png)
+[Activity Titles](files/4-Aktiviteetit2.png)
 
-![Paikat](files/4-Aktiviteetit3.png)
+[Activity Details](files/4-Aktiviteetit3.png)
 
 ### Minä / Me
 
@@ -52,7 +52,7 @@ This image was excluded because it contains personal data.
 
 ### Asetukset / Settings
 
-![Paikat](files/6-Asetukset.png)
+[Settings](files/6-Asetukset.png)
 
 # Plans From the Time When Building the App
 
