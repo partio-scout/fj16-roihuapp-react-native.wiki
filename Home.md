@@ -1,22 +1,20 @@
-Tervetuloa fj16-roihuapp-react-native wikiin. Welcome to the wiki of fj16-roihuapp-react-native.
+Welcome to the wiki of fj16-roihuapp-react-native.
 
 # Screen Shots of the Finished App
 
 The following sections display the screen shots of the finished app.
 
-[Paikat](files/Paikat-2016-05-17.png)
-
 ### Kalenteri / Calendar
 
-![Paikat](files/1-Kalenteri.png)
+![Calendar Event List](files/1-Kalenteri.png)
 
-![Paikat](files/1-Kalenteri2.png)
+![Calendar Event Details](files/1-Kalenteri2.png)
 
 ### Kartta / Map
 
-![Paikat](files/2-Kartta.png)
+![Map Zoomed Out](files/2-Kartta.png)
 
-![Paikat](files/2-Kartta2.png)
+![Map Zoomed In](files/2-Kartta2.png)
 
 ### Tapahtumat / Events
 
@@ -50,7 +48,7 @@ The following sections display the screen shots of the finished app.
 
 ### Minä / Me
 
-Tätä kuvaa ei ole. / This image is missing.
+This image was excluded because it contains personal data.
 
 ### Asetukset / Settings
 
